@@ -1,0 +1,9 @@
+9th World Congress on Nursing and Healthcare held in Philadelphia, USA during 20th and 21st February 2020 with the theme"Extension of Clinical Practices and Significant Need of Nursing Care". World Congress on Nursing and Healthcare provides you an amazing chance to listen to vary of Healthcare topics across the industry. It's an intimate platform to have interaction along with your peers, hear concerning new trends and innovation and interact with vendors from startups up to established within the same domain. This is often the place to grasp to know about the newest and greatest that's happening around the world to make healthcare better.
+
+World Congress on Nursing and Healthcare is a podium for nursing students, faculty, deans, researchers, and privileged to team up on topics affecting nursing and Healthcare education. Nursing-2020 will have 5-6 world level (Highly cited class) plenary speakers, established Keynote speakers, workshops, symposium, active Invited speakers and fresh contributed speakers. In addition, a variety of poster presentations along with workshops and special sessions would be interested in the audience.
+
+Nursing-2020 brings along a good cluster of thought leaders to debate the transformation of Nursing practicing and healthcare, the finance, and delivery of care and therefore the opportunities to bring a lot of value to the society. This congress will be a result of an educational experience that coupled key pediatric health issues with expert speakers Professors who addressed these issues in their presentations on evolving clinical practice, new intervention strategies, and targeted observed questioning and research.
+
+We sincerely hope that Nursing-2020  serves as an international platform for meeting researchers from around the worldwide professional contact and create new opportunities, including establishing new collaborations.
+
+Official Website: https://scientificfederation.com/nursing-2020/
